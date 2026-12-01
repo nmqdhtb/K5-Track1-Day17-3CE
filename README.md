@@ -100,88 +100,85 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md). Ghi chép, bản ghi và transc
 
 ---
 
-## 3. Conversation Guide (bản đã dùng để phỏng vấn)
+## 3. Conversation Guide — phiên bản cuối (đã sửa sau phỏng vấn)
 
-> Đây là bản Conversation Guide nhóm đã dùng trực tiếp trong 3 buổi phỏng vấn (xem thêm [chang2-conversation-guide.md](chang2-conversation-guide.md)). Giả thuyết mang sang từ Chặng 1: **Pain A** (ma sát nhập liệu); nhánh cạnh tranh cần phát hiện: **Pain B** (nhớ và chốt số tiền).
+> Đây là bản nhóm sẽ dùng cho lần phỏng vấn thật tiếp theo. Bản đã dùng trong 3 buổi phỏng vấn thực hành được giữ nguyên ở [chang2-conversation-guide.md](chang2-conversation-guide.md). Những chỗ đã sửa và lý do được liệt kê ở cuối mục này.
+>
+> **Vì sao đổi trọng tâm:** Cả 3 người được phỏng vấn đều chuyển tiền cho người quen rất nhanh, bằng mã QR hoặc tài khoản đã lưu sẵn. Điều cả 3 người cùng gặp là để sau rồi quên chuyển (P1, P2, P3). Hai người còn từng chuyển thiếu vì nhớ sai số tiền (P2, P3). Vì vậy bản này tập trung vào việc **vì sao người ta trả chậm hoặc trả sai số tiền**, và vào **người đã trả trước cho cả nhóm**, thay vì các bước thao tác trên app.
 
-### Big 3 — Ba điều quan trọng nhất cần học
+### Ba điều quan trọng nhất cần tìm hiểu
 
-| # | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
+| # | Điều cần tìm hiểu | Cần nghe được điều gì | Điều gì khiến nhóm phải xem lại hướng đi |
 | :---: | :--- | :--- | :--- |
-| 1 | **Ở lần chuyển gần nhất, bước nào thực sự tốn công?** *(ma sát nhập liệu có thật không)* | Trình tự thao tác cụ thể: lấy thông tin người nhận từ đâu (danh sách gần đây, xin STK, QR), mất bao lâu, có bước nào phải làm lại | Người nhận có sẵn trong danh sách gần đây / quét QR xong trong vài giây, user không nhắc bước nào phiền → **A yếu** |
-| 2 | ⚠️ **Câu "đáng sợ": Khi có chậm trễ hay quên trả, nguyên nhân thật là gì?** *(thao tác hay chuyện khác)* | Lần gần đây trả muộn/quên/bị nhắc; lý do thực tế: "ngại mở app, xin STK" (A) vs "chưa biết phần mình bao nhiêu / chờ bạn báo số / quên mất" (B) | Lý do trì hoãn nằm ở số tiền chưa rõ hoặc không có gì nhắc → **chuyển sang B**; không bao giờ trì hoãn → pain không đáng giải |
-| 3 | **Ma sát có lặp lại và có hậu quả/workaround không?** *(pain có đủ lớn)* | Tần suất (mấy lần/tuần); workaround đã dùng (lưu STK vào ghi chú, chụp QR, gom nhiều khoản chuyển một lần); hậu quả (chuyển nhầm, bị nhắc nợ, ngại với bạn) | Thi thoảng mới chuyển, không có workaround, không có hậu quả → chỉ là **bất tiện nhỏ** |
+| 1 | **Vì sao người ta trả chậm hoặc quên trả?** | Một lần cụ thể gần đây không trả ngay: lúc đó đang làm gì, để sau bao lâu, điều gì làm họ nhớ ra | Người được phỏng vấn luôn trả ngay, hoặc lý do trả chậm nằm ở thao tác chuyển tiền → quay lại hướng "thao tác chuyển tiền tốn công" |
+| 2 | ⚠️ **Câu có thể làm nhóm đổi hướng: số tiền mỗi người phải trả được chốt và ghi lại thế nào?** | Ai tính số tiền, tính ở đâu (tại bàn, trong nhóm chat, nói miệng); có lần nào trả lệch số không và vì sao | Số tiền luôn rõ ràng, được ghi lại và không ai trả lệch → việc trả sai số tiền không phải vấn đề đáng giải quyết |
+| 3 | **Người đã trả trước cho cả nhóm gặp khó khăn gì?** | Họ nhắc mấy lần, nhắc bằng cách nào, theo dõi ai đã trả ra sao, có ngại khi nhắc không | Mọi người tự trả đủ, người trả trước không phải nhắc hay theo dõi gì → gánh nặng này nhỏ, không đáng ưu tiên |
 
-### Khung phỏng vấn đã sử dụng
+### Kịch bản phỏng vấn
 
-- **Tiêu chí tuyển người:** Người đã **chuyển tiền cho bạn bè hoặc người thân bằng ví điện tử hoặc app ngân hàng** trong vòng **7 ngày** gần đây (ưu tiên người từng trả lại tiền chi chung: ăn uống, đi chơi).
-- **Recruitment check** *(chỉ để tuyển đúng người, không tính là evidence)*:
-  > "Trong 7 ngày vừa rồi, bạn có chuyển tiền cho bạn bè hay người thân nào qua app không?"
-  > → Nếu "không" hoặc chỉ chuyển cho chính mình / thanh toán hóa đơn → báo giảng viên đổi cặp.
+- **Tiêu chí chọn người:** Người trong **7 ngày** gần đây đã đi ăn hoặc đi chơi chung với bạn bè, đồng nghiệp và có chia tiền, **hoặc** là người đã trả trước cho cả nhóm.
+- **Câu hỏi kiểm tra trước khi phỏng vấn** *(chỉ để chọn đúng người, không dùng làm bằng chứng)*:
+  > "Tuần vừa rồi bạn có đi ăn hay đi chơi chung mà một người trả trước cho cả nhóm không?"
+  > → Nếu không có lần nào như vậy, báo giảng viên để đổi người.
 - **Lời mở đầu:**
-  > "Cảm ơn bạn đã dành 15 phút. Mình đang tìm hiểu cách mọi người xử lý chuyện tiền nong với bạn bè, người thân trong cuộc sống hằng ngày. Không có câu trả lời đúng hay sai, mình chỉ muốn nghe bạn kể lại những gì đã thực sự xảy ra. Mình có thể ghi âm để xem lại sau không? Bản ghi chỉ dùng trong lớp học, không chia sẻ công khai."
-  > *(Không nhắc tới: AI, giọng nói, "gõ một câu", tính năng mới, "xin feedback".)*
-- **Story opener:**
-  > "Kể mình nghe về **lần gần nhất** bạn chuyển tiền cho bạn bè hoặc người thân nhé — chuyện gì dẫn tới việc đó?"
+  > "Cảm ơn bạn đã dành 15 phút. Mình đang tìm hiểu cách mọi người chia tiền khi đi ăn, đi chơi chung với bạn bè. Không có câu trả lời đúng hay sai, mình chỉ muốn nghe bạn kể lại những gì đã thực sự xảy ra. Mình có thể ghi âm để xem lại sau không? Bản ghi chỉ dùng trong lớp học, không chia sẻ công khai."
+  > *(Bấm ghi âm trước khi hỏi câu xin phép, để lời đồng ý của người được phỏng vấn nằm trong bản ghi.)*
+- **Câu mở chuyện:**
+  > "Kể mình nghe về **lần gần nhất** bạn đi ăn hay đi chơi chung mà phải chia tiền nhé. Hôm đó ai trả trước?"
 
-**Big 3 Questions:**
+**Ba câu hỏi chính:**
 
-| # | Điều cần học | Câu hỏi đã dùng |
+| # | Điều cần tìm hiểu | Câu hỏi sẽ dùng |
 | :---: | :--- | :--- |
-| 1 | Bước nào thực sự tốn công | "Lần đó, từ lúc bạn nghĩ 'phải chuyển tiền' cho tới lúc chuyển xong, bạn đã làm những bước gì? Bạn lấy số tài khoản của người đó ở đâu?" *(Nếu user chọn từ danh sách gần đây/QR thì bỏ vế sau, tránh gợi ý xin STK là phiền.)* |
-| 2 | Nguyên nhân thật của chậm trễ / quên | "Có lần nào gần đây bạn định chuyển trả ai đó mà để một lúc sau mới chuyển, hoặc quên luôn không? Lúc đó chuyện gì khiến bạn chưa chuyển ngay?" |
-| 3 | Tần suất, workaround, hậu quả | "Trong tuần vừa rồi chuyện chuyển tiền qua lại với bạn bè xảy ra mấy lần? Lần trước đó thì sao — có gì khác không?" + "Đã bao giờ có chuyện gì trục trặc chưa — chuyển nhầm, thiếu tiền, phải nhắc nhau?" |
+| 1 | Vì sao trả chậm hoặc quên trả | "Lần đó bạn chuyển trả lúc nào? Nếu không chuyển ngay thì lúc đó bạn đang làm gì? Sau đó điều gì làm bạn nhớ ra?" |
+| 2 | Số tiền được chốt và ghi lại thế nào | "Số tiền phần bạn hôm đó là bao nhiêu? Ai tính, và tính ở đâu? Có lần nào bạn trả lệch số không? Kể mình nghe lần đó." |
+| 3 | Khó khăn của người trả trước | "Lần gần nhất **bạn** là người trả trước cho cả nhóm là khi nào? Sau đó bạn làm gì để lấy lại tiền?" |
 
-**Probe bank (chỉ dùng khi cần đào sâu):**
+- *Câu hỏi thêm, nếu người được phỏng vấn kể về việc chuyển cho người mới không có mã QR (nhà xe, chủ trọ…):* "Lần đó bạn lấy số tài khoản từ đâu? Mất bao lâu? Có lần nào gõ nhầm không?"
+
+**Câu hỏi để hỏi tiếp khi cần làm rõ câu chuyện:**
 - "Lúc đó chuyện gì xảy ra tiếp theo?" / "Bạn đã làm gì?" / "Vì sao bạn chọn cách đó?"
-- "Phần nào khó nhất?" / "Bạn đã thử cách nào khác chưa?" / "Việc đó kéo theo hậu quả gì?" / "Lần gần nhất trước đó là khi nào?"
-- *(Thêm cho case)* "Số tiền đó bạn biết từ đâu — tự tính hay người kia báo?"
-- *(Thêm cho case)* "Bạn có lưu thông tin tài khoản của bạn bè ở đâu không? Cho mình xem được không?"
-- *(Thêm cho case)* "Người nhận có phải nhắc bạn không? Họ nhắc thế nào?"
+- "Phần nào khó nhất?" / "Bạn đã thử cách nào khác chưa?" / "Việc đó kéo theo chuyện gì?" / "Lần trước đó là khi nào?"
+- "Sau khi quên, bao lâu thì bạn nhớ ra? Ai nhắc bạn, và nhắc thế nào?"
+- "Lần trả thiếu đó thiếu bao nhiêu? Ai phát hiện ra? Hai bên xử lý thế nào?"
+- "Bạn theo dõi ai đã trả, ai chưa trả bằng cách nào? Cho mình xem được không?"
 
-**Ba phản xạ khi data bắt đầu lệch:**
+**Cách xử lý khi câu chuyện đi lệch:**
 
-| User đưa ra | Phản xạ | Cách quay lại evidence |
+| Người được phỏng vấn | Cách xử lý | Câu nói để quay lại |
 | :--- | :--- | :--- |
-| Lời khen ("app này tiện lắm") | **Deflect** | "Cảm ơn bạn! Quay lại lần chuyển hôm đó, sau bước … bạn làm gì?" |
-| Câu chung chung / lời hứa tương lai ("thường thì", "chắc sẽ") | **Anchor** | "Lần gần nhất chuyện đó xảy ra là khi nào? Kể mình nghe lần đó." |
-| Ý tưởng / feature request ("giá mà app tự điền sẵn") | **Dig** | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý chuyện đó ra sao?" |
+| Khen ("app này tiện lắm") | Cảm ơn ngắn rồi quay lại câu chuyện | "Cảm ơn bạn! Quay lại hôm đó, sau bước … bạn làm gì?" |
+| Nói chung chung hoặc nói về tương lai ("thường thì", "chắc sẽ") | Đưa về một lần cụ thể | "Lần gần nhất chuyện đó xảy ra là khi nào? Kể mình nghe lần đó." |
+| Đưa ra ý tưởng tính năng ("giá mà app tự nhắc") | Hỏi ý tưởng đó giải quyết điều gì | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý chuyện đó ra sao?" |
 
-### Tự rà soát trước phỏng vấn và phân công
+**Những điều người phỏng vấn không làm:**
+- Không nhắc tới "hệ thống", "dự án", "ứng dụng ngân hàng", AI, giọng nói hay bất kỳ tính năng nào, kể cả ở lời mở đầu và lời kết.
+- Không kể ý tưởng của nhóm và không hỏi "bạn thấy có ổn không" hay "bạn muốn cải thiện gì".
+- Không đặt câu hỏi có sẵn đáp án (ví dụ "do A chứ không phải do B đúng không?") và không tóm tắt thay người được phỏng vấn.
+- Không hỏi theo kiểu "thường thì", "một tuần mấy lần"; luôn hỏi về một lần cụ thể.
+- Giữ một cách xưng hô từ đầu đến cuối buổi.
 
-- **Tự rà soát:** Không lộ solution (không nhắc AI, giọng nói, ô nhập câu lệnh) · Không hỏi ý kiến hay dự đoán tương lai · Story opener neo vào "lần gần nhất" · 3 câu hỏi chính nối trực tiếp với Big 3 · Q2 có thể làm giả thuyết A yếu đi và mở ra tín hiệu cho B.
+### Những gì đã sửa so với bản trước phỏng vấn và vì sao
 
-| Thành viên (Mã HV) | Người được phỏng vấn (Mã) | Đạt tiêu chí tuyển |
+| Chỗ sửa | Lý do (từ 3 buổi phỏng vấn) |
+| :--- | :--- |
+| Đổi trọng tâm từ "bước nào trong lúc chuyển tiền tốn công" sang **"vì sao trả chậm hoặc quên trả"** và **"số tiền được chốt thế nào"** | Cả 3 người đều chuyển cho người quen rất nhanh, bằng mã QR hoặc tài khoản đã lưu. Điều lặp lại là để sau rồi quên (P1, P2, P3) và nhớ sai số tiền (P2, P3). |
+| Thêm câu hỏi về **người đã trả trước** | P2 và P3 đều kể về người ứng tiền trước phải đi nhắc, đi đòi và tự theo dõi ai đã trả. |
+| Chỉ chọn người đã **chia tiền chung** trong 7 ngày qua | P1 chủ yếu chuyển tiền trong gia đình, còn lần chuyển cho bạn là cho mượn tiền gấp, chưa phải tình huống chia tiền chung. |
+| Câu mở chuyện hỏi thẳng về **một lần chia tiền cụ thể** | Buổi của P2 hỏi theo kiểu "thường thì" nên câu trả lời chung chung. |
+| Thêm câu hỏi "Sau đó điều gì làm bạn nhớ ra?" và các câu hỏi tiếp về lần quên, lần trả thiếu | Ở cả 3 buổi, người phỏng vấn chưa hỏi tiếp sau khi người được phỏng vấn kể đã quên hoặc đã trả thiếu. |
+| Bỏ các từ "ứng dụng ngân hàng", "dự án", "hệ thống" khỏi lời mở đầu và lời kết | Buổi của P2 lộ chủ đề ngay từ đầu ("ứng dụng ngân hàng"), và cuối buổi P2 có hỏi về "dự án". Cuối buổi của P1 có nhắc "hệ thống của mình". |
+| Thêm mục **Những điều người phỏng vấn không làm** | Buổi của P3 có kể ý tưởng và hỏi ý kiến. Buổi của P2 và P3 có câu hỏi gợi sẵn đáp án. |
+| Thêm câu hỏi riêng cho trường hợp **chuyển cho người mới không có mã QR** | P3 cho thấy đây là trường hợp duy nhất việc nhập tay còn mất công (ví dụ nhà xe đọc số tài khoản qua điện thoại). |
+| Bấm ghi âm trước khi xin phép | Chỉ buổi của P1 ghi lại được lời đồng ý của người được phỏng vấn. Ở buổi của P2 và P3, việc xin phép diễn ra trước khi bấm ghi. |
+
+### Phân công phỏng vấn thực hành đã thực hiện
+
+| Thành viên (Mã HV) | Người được phỏng vấn (Mã) | Đúng người cần tìm |
 | :--- | :--- | :---: |
 | Nguyễn Ngọc Quang (2A202603773) | P1 — Nguyễn Quang Vũ (2A202603407) | ✅ |
 | Nguyễn Minh Quân (2A202603794) | P2 — Đoàn Anh Hùng (2A202603880) | ✅ |
 | Nguyễn Thị Hồng Hạnh (2A202603537) | P3 — Trương Anh Đức (2A202604096) | ✅ |
-
----
-
-### Bản chỉnh sửa Conversation Guide (dự kiến cho vòng fieldwork tiếp theo)
-
-Sau 3 buổi phỏng vấn, nhóm rút ra các điểm cần chỉnh lại trước khi đi fieldwork thật:
-
-| Chỗ sửa | Lý do (từ 3 buổi phỏng vấn) |
-| :--- | :--- |
-| Đổi trọng tâm Big 3 từ "bước nào tốn công" sang **"vì sao trả chậm/quên"** và **"số tiền chốt thế nào"** | Cả 3 người đều chuyển cho người quen rất nhanh (quét QR hoặc chọn tài khoản đã lưu). Vấn đề lặp lại là để sau rồi quên (P1, P2, P3) và nhớ sai số tiền (P2, P3). |
-| Thêm câu hỏi về **người đã trả trước** | P2 và P3 đều nhắc tới người ứng tiền trước phải đi nhắc, đi đòi, theo dõi ai đã trả. |
-| Siết tiêu chí tuyển vào **lần chi chung** trong 7 ngày qua | P1 chủ yếu chuyển trong gia đình (3 lần/tuần) và lần chuyển cho bạn là cho mượn tiền gấp, chưa chạm vào tình huống chia tiền chung. |
-| Story opener hỏi thẳng về một **lần chia tiền cụ thể** | Buổi P2 hỏi kiểu "thường thì" nên câu trả lời bị chung chung. |
-| Bỏ "ứng dụng ngân hàng", "dự án", "hệ thống" khỏi lời mở đầu và lời kết | Buổi P2 bị lộ chủ đề ("ứng dụng ngân hàng", "dự án"); buổi P1 cuối buổi có nhắc "hệ thống của mình". |
-| Thêm mục **Những điều người phỏng vấn không làm** | Buổi P3 có kể ý tưởng và hỏi ý kiến; buổi P2 và P3 có câu gợi sẵn đáp án. |
-| Thêm câu hỏi riêng cho trường hợp **chuyển cho người mới không có QR** | P3 cho thấy đây là chỗ duy nhất việc nhập tay còn phiền (VD: nhà xe đọc số tài khoản). |
-
-**Khung câu hỏi cập nhật cho vòng sau:**
-- **Tiêu chí tuyển & Recruitment check:** Người trong 7 ngày qua đã trả lại tiền chi chung với bạn bè/đồng nghiệp hoặc là người đã trả trước cho cả nhóm. *"Tuần vừa rồi bạn có đi ăn hay đi chơi chung mà một người trả trước cho cả nhóm không?"*
-- **Story opener:** *"Kể mình nghe về **lần gần nhất** bạn đi ăn hay đi chơi chung mà phải chia tiền nhé. Hôm đó ai trả trước?"*
-- **Big 3 Questions mới:**
-  1. *(Lần trả chậm/quên)* "Lần đó bạn chuyển trả lúc nào? Nếu không chuyển ngay thì lúc đó bạn đang làm gì? Sau đó điều gì làm bạn nhớ ra?"
-  2. ⚠️ *(Cách chốt số tiền — câu có thể làm nhóm đổi hướng)* "Số tiền phần bạn hôm đó là bao nhiêu? Ai tính, và tính ở đâu? Có lần nào bạn trả lệch số không? Kể mình nghe lần đó."
-  3. *(Gánh nặng của người trả trước)* "Lần gần nhất **bạn** là người trả trước cho cả nhóm là khi nào? Sau đó bạn làm gì để lấy lại tiền?"
-  - *Câu hỏi phụ nếu user kể chuyển cho người mới không có QR (nhà xe, chủ trọ…):* "Lần đó bạn lấy số tài khoản từ đâu? Mất bao lâu?"
-- **Những điều người phỏng vấn không làm:** Không mô tả ý tưởng hay hỏi "thấy ok không" · Không hỏi "muốn cải thiện gì / góp ý cho dự án" · Không tự tóm tắt hay gợi sẵn đáp án ("do A chứ không phải B đúng không?") · Không bảo ước lượng ("thường thì", "một tuần mấy lần"), luôn neo về các lần cụ thể.
 
 ---
 
@@ -221,16 +218,20 @@ Sau 3 buổi phỏng vấn, nhóm rút ra các điểm cần chỉnh lại trư�
 
 ### Nguyễn Ngọc Quang — 2A202603773 · phỏng vấn P1 (Nguyễn Quang Vũ)
 
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
-   - Với người quen đã gửi mã QR, thao tác chuyển khoản rất nhanh (quét QR, nhập số tiền, xác nhận), nên **Giả thuyết A (ma sát nhập liệu)** không đúng với P1.
-   - Phát hiện thêm nguyên nhân quên trả đến từ gián đoạn khách quan: P1 mở app định chuyển thì ngân hàng báo *"hệ thống đang bận"*, định để chiều tối về chuyển rồi *"quên béng đi mất"* — tương đồng với hướng "để sau rồi quên" của Giả thuyết B.
-   - Không phải ai có chuyển tiền trong 7 ngày qua cũng thuộc tình huống chia tiền chung với bạn bè (P1 chủ yếu chuyển trong gia đình, 3 giao dịch/tuần; lần gần nhất chuyển cho bạn là cho mượn tiền gấp).
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
-   - *Câu hỏi hiệu quả:* Câu mở đầu *"lần gần nhất"* và câu hỏi về các bước giúp P1 kể mạch lạc chuyện bạn gửi QR mượn tiền; câu *"có lần nào định chuyển cho ai đó mà một lúc sau mới chuyển hoặc quên luôn không?"* mở ra câu chuyện cụ thể về lần quên do hệ thống ngân hàng bận.
-   - *Bỏ lỡ tín hiệu / cần tránh:* Khi P1 kể *"quên béng đi mất"*, chưa hỏi đào sâu sau đó bao lâu mới nhớ, bạn có phải nhắc không và hậu quả gì xảy ra; bỏ qua vế sau của câu hỏi 3 (trục trặc, chuyển nhầm/thiếu, nhắc nhau) và chưa hỏi về các lần đi ăn/đi chơi chia tiền chung; cuối buổi lỡ nhắc *"insight cho hệ thống của mình"* và đổi cách xưng hô giữa chừng ("anh/em" → "mình/bạn").
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-   - *Hỏi ai:* Tuyển đúng người trong 7 ngày qua có **chia tiền ăn uống/đi chơi chung** với bạn bè (hoặc là người trả trước cho cả nhóm).
-   - *Hỏi gì:* Khi nghe chi tiết "quên" sẽ đào sâu ngay (*"Sau đó chuyện gì xảy ra tiếp theo? Ai nhắc? Hậu quả là gì?"*); hỏi đủ về các lần chuyển thiếu/nhầm; giữ xưng hô nhất quán và tuyệt đối không nhắc tới *"hệ thống"* hay *"dự án"*.
+1. **Câu hỏi nào đã giúp người được phỏng vấn kể một tình huống cụ thể?**
+   - Câu *"Có lần nào bạn định chuyển trả ai đó mà để một lúc sau mới chuyển, hoặc quên luôn không?"* giúp P1 kể lại một lần cụ thể: P1 mở app định chuyển thì ngân hàng báo *"hệ thống đang bận"*, P1 định để chiều tối về chuyển rồi *"quên béng đi mất"*.
+   - Câu mở đầu hỏi về **lần gần nhất** P1 chuyển tiền cho bạn bè cũng hiệu quả. P1 kể lại từng bước: bạn gửi mã QR, P1 quét mã, nhập số tiền rồi xác nhận. Nhờ vậy mình thấy với người quen, việc chuyển tiền diễn ra rất nhanh.
+
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Hỏi tiếp khi người được phỏng vấn nhắc tới một chi tiết quan trọng.** Khi P1 nói đã quên chuyển, mình chưa hỏi tiếp sau bao lâu thì P1 nhớ ra, người nhận có phải nhắc không và chuyện đó ảnh hưởng thế nào.
+   - **Hỏi hết các ý đã chuẩn bị.** Mình bỏ qua phần hỏi về những lần chuyển nhầm, chuyển thiếu hoặc phải nhắc nhau, và chưa hỏi P1 có hay đi ăn, đi chơi rồi chia tiền với bạn bè không.
+   - **Chọn đúng người.** P1 chủ yếu chuyển tiền cho người trong gia đình, còn lần chuyển cho bạn là cho mượn tiền gấp. Đây chưa phải tình huống chia tiền chung mà nhóm muốn tìm hiểu.
+   - **Giữ lời lẽ trung lập và nhất quán.** Cuối buổi mình lỡ nói *"hệ thống của mình"*, làm lộ ra rằng nhóm đang làm một sản phẩm. Mình cũng đổi cách xưng hô giữa chừng, từ "anh/em" sang "mình/bạn".
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   - **Tiêu chí chọn người:** chỉ chọn người đã đi ăn hoặc đi chơi chung và chia tiền với bạn bè trong 7 ngày qua. Lý do: buổi của P1 cho thấy tiêu chí cũ ("có chuyển tiền cho bạn bè hoặc người thân") vẫn chọn trúng người chỉ chuyển tiền trong gia đình.
+   - **Câu hỏi về việc trả chậm:** thêm *"Sau đó điều gì làm bạn nhớ ra?"*. Lý do: ở buổi của P1, chính chỗ này mình đã không hỏi tiếp nên không biết chuyện gì xảy ra sau khi P1 quên.
+   - **Lời mở đầu và lời kết:** bỏ các từ như "hệ thống", "dự án", "ứng dụng ngân hàng". Lý do: các từ này làm người được phỏng vấn đoán ra sản phẩm nhóm đang làm, và cả buổi của mình lẫn buổi của P2 đều mắc lỗi này.
 
 ### Nguyễn Minh Quân — 2A202603794 · phỏng vấn P2 (Đoàn Anh Hùng)
 
