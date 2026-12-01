@@ -248,14 +248,28 @@ Danh sách thành viên: xem [TEAM.md](TEAM.md). Ghi chép, bản ghi và transc
 ### Nguyễn Thị Hồng Hạnh — 2A202603537 · phỏng vấn P3 (Trương Anh Đức)
 
 1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
-   - Với người quen đã lưu sẵn tài khoản, P3 chuyển rất nhanh và nói *"không có vấn đề gì lắm"* — bác bỏ Giả thuyết A trong bối cảnh bạn bè. Thao tác nhập tay chỉ chậm khi chuyển cho **người mới không gửi QR** (ví dụ nhà xe nhắn hoặc đọc số tài khoản qua điện thoại).
-   - Nguyên nhân trả chậm 2 ngày là đang học nên cất máy rồi quên, còn nhiều lần **chuyển thiếu tiền** là do số tiền chỉ thỏa thuận miệng không ai ghi lại — củng cố mạnh hướng Giả thuyết B (nhớ phải trả và chốt số tiền).
+   - **Giả thuyết A bị bác bỏ khi chuyển cho người quen.** P3 tự giải quyết ma sát nhập liệu bằng cách lưu sẵn mọi tài khoản *"từ người thân đến bạn bè rồi đến những cái nhà xe"*, và nói *"nhanh hơn thì ok thôi chứ không thay đổi gì cũng không có vấn đề gì"*. P3 hài lòng với hiện trạng, động lực đổi thói quen thấp.
+   - **Giả thuyết B gồm hai pain khác nhau, cần hai hướng giải quyết riêng:**
+     - *Quên trả do bị gián đoạn:* có tiền từ 2 ngày trước nhưng đang học nên cất máy, *"tí về nhà chuyển sau"*, bạn nhắc mới nhớ.
+     - *Trả thiếu do không có nơi chốt số tiền:* *"nói mồm qua loa thì mình hay bị chuyển thiếu"*.
+   - **Ma sát nhập liệu chỉ còn khi người nhận mới không gửi QR** (nhà xe nhắn SMS hoặc đọc số tài khoản qua điện thoại). Đây là chỗ duy nhất việc "đọc thông tin rồi tự điền" có thể có giá trị, nhưng chưa có câu chuyện cụ thể.
+   - **Rủi ro cần kiểm chứng:** sau khi bị lộ ý tưởng, P3 lo rằng lúc *"đang bận vội"* thì dễ bị nghe nhầm và chuyển sai. Đây là ý kiến, không phải hành vi, nhưng chỉ ra một mâu thuẫn: **giải pháp nhắm vào lúc người dùng bận, cũng là lúc họ ít kiểm tra màn xác nhận nhất.**
+
 2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
-   - *Câu hỏi hiệu quả:* Câu mở đầu *"lần gần nhất"* và *"có lần nào định chuyển cho ai đó xong quên, lâu sau mới nhớ không?"* mở ra câu chuyện rõ nhất trong 3 buổi (có tiền từ 2 ngày trước, đang học cất máy rồi quên, bạn nhắc mới chuyển); câu hỏi về việc lưu tài khoản cũng làm rõ thói quen lưu sẵn từ người thân, bạn bè tới nhà xe.
-   - *Dẫn dắt / bỏ lỡ tín hiệu:* Đặt câu hỏi gợi sẵn đáp án (*"Chuyển thiếu là do không ghi note thôi chứ không phải do thao tác nhập đúng không?"*); mô tả trực tiếp ý tưởng chuyển tiền bằng câu lệnh/giọng nói và hỏi *"có ok không"*, *"tại sao ngân hàng không làm"*; tự đưa ví dụ (QR, người lớn tuổi) và tự tóm tắt thay P3 (*"chắc sẽ không chuyển nhầm đâu"*); chưa hỏi đào sâu lần chuyển thiếu gần nhất (thiếu bao nhiêu, ai phát hiện, xử lý ra sao) và lần chuyển cho nhà xe.
+   - *Hiệu quả:* câu *"lần gần nhất"* và *"có lần nào định chuyển xong quên… lâu sau mới nhớ không?"* mở ra câu chuyện cụ thể nhất (cất máy trong giờ học, bạn nhắc mới chuyển). Câu hỏi về lưu tài khoản làm lộ ra workaround.
+   - *Dẫn dắt:* hỏi *"thường là"* thay vì neo vào lần vừa kể; tự đồng tình và kết luận thay (*"bạn thì chắc là sẽ không có chuyển nhầm đâu"*); gợi sẵn đáp án (*"do không ghi note chứ không phải do thao tác nhập đúng không?"*); mô tả ý tưởng, hỏi *"có ok không"* và tự đưa ra nhóm người lớn tuổi. Vì vậy nhận xét *"khá là ổn"* và các ý kiến về voice không tính là bằng chứng. P3 cũng không phản hồi gì về người lớn tuổi.
+   - *Bỏ lỡ:* cắt ngang chuyện nhà xe bằng gợi ý QR; chưa đào sâu lần chuyển thiếu gần nhất (thiếu bao nhiêu, ai phát hiện); chưa hỏi vì sao chuyển qua ngân hàng thay vì ví.
+
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-   - *Hỏi ai:* Tập trung vào người trong 7 ngày qua có **lần chia tiền chung** với bạn bè (cả người trả lại và người ứng tiền trước), và có thể kiểm tra riêng nhóm thường xuyên phải chuyển cho người mới không có QR.
-   - *Hỏi gì:* Tuyệt đối không kể ý tưởng hay hỏi *"có ok không"* / *"muốn cải thiện gì"*; dùng câu hỏi mở khi đào sâu (*"Vì sao lần đó bị thiếu? Số tiền được chốt và ghi lại ở đâu?"*) và hỏi kỹ hơn về lần chuyển thiếu cũng như lần chuyển cho nhà xe.
+   - *Hỏi ai:*
+     - Người trẻ có lần chia tiền chung trong 7 ngày qua (cả người trả lại và người ứng trước).
+     - Người hay chuyển cho người nhận mới không có QR (nhà xe, chủ trọ).
+     - **Người lớn tuổi (50+) tự chuyển tiền qua app** trong 7 ngày qua. Lý do: người trẻ đã hết ma sát nhờ thói quen lưu tài khoản và dùng QR, nên ma sát có thể phụ thuộc vào mức thành thạo công nghệ. Đây là suy luận, cần kiểm chứng như một giả thuyết riêng.
+   - *Hỏi gì:*
+     - Không mô tả ý tưởng, không hỏi "có ok không", không kết luận thay người được phỏng vấn.
+     - Với người lớn tuổi: *"Lần gần nhất bác chuyển tiền, bác làm những bước nào? Có bước nào phải dừng lại hoặc nhờ người khác không? Bác kiểm tra lại thông tin thế nào?"*
+     - **Ủng hộ giả thuyết:** phải nhờ con cháu, ghi số tài khoản ra giấy, bỏ dở, từng nhập sai.
+     - **Bác bỏ giả thuyết:** tự chuyển trơn tru qua QR hoặc tài khoản đã lưu; hoặc nỗi lo lớn nhất là chuyển nhầm, lừa đảo. Khi đó để AI tự chọn người nhận có thể khiến họ lo hơn.
 
 ---
 
